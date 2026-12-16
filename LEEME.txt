@@ -1,0 +1,50 @@
+WATCHES — PAQUETE COMPLETO
+==========================
+
+Contenido
+---------
+sitio-web/index.html            Landing principal (colección y precios)
+sitio-web/oferta.html           Página de oferta: combo con 10% de descuento al llevar 2 o más relojes
+manual-de-marca/manual-de-marca.pdf    Manual de marca (8 páginas)
+manual-de-marca/manual-de-marca.html   El mismo manual para verlo en el navegador
+imagenes/                       Las 3 fotos de los relojes en su tamaño original
+logo/                           Isotipo en SVG: sobre negro, sobre marfil y sobre oro
+
+
+Cómo publicar el sitio y obtener un enlace
+------------------------------------------
+Sube la carpeta "sitio-web" (los dos archivos juntos) a cualquiera de estos servicios:
+
+1) Netlify Drop (el más rápido): entra a app.netlify.com/drop y arrastra la carpeta "sitio-web".
+2) Cloudflare Pages o Vercel: crea un proyecto nuevo y sube la carpeta.
+3) GitHub Pages: sube los archivos a un repositorio y activa Pages.
+
+El archivo "index.html" es la página de inicio; "oferta.html" queda en tu-enlace/oferta.html.
+Las fotos ya van incrustadas en los HTML, no necesitas subir la carpeta "imagenes".
+Las tipografías se cargan desde Google Fonts, así que hace falta conexión a internet.
+
+
+Tus datos (en los dos archivos del sitio)
+-----------------------------------------
+Abre index.html y oferta.html con un editor de texto (Bloc de notas sirve), busca la línea:
+
+    var CFG = { whatsapp: "", fechaFin: "", ciudad: "", instagram: "" };
+
+y complétala, por ejemplo:
+
+    var CFG = { whatsapp: "573001234567", fechaFin: "30 de noviembre", ciudad: "Manizales", instagram: "@watches" };
+
+- whatsapp: código de país + número, sin "+" ni espacios. Con él, todos los botones "Lo quiero" y
+  "Pedir por WhatsApp" abren el chat directo contigo.
+- fechaFin, ciudad e instagram reemplazan los textos entre corchetes.
+
+En oferta.html puedes cambiar el porcentaje de descuento en la línea:
+
+    var DESCUENTO = 0.10;
+
+
+Notas
+-----
+- Las fotos de los relojes son de la marca Q&Q; Watches es el nombre de tu tienda.
+- La tabla de combos de oferta.html tiene los valores calculados con 10% (están escritos a mano).
+  Si cambias el porcentaje, actualiza también esa tabla.
